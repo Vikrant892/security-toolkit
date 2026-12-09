@@ -15,7 +15,7 @@ python jwt_decoder.py
 ```
 
 ## Added
-2026-11-24
+2026-12-09
 
 ---
 *Part of [Security & Data Toolkit](../../..) - Daily tools for cybersecurity, data engineering, and ML.*
