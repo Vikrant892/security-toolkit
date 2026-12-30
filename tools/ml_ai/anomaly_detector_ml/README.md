@@ -15,7 +15,7 @@ python anomaly_detector_ml.py
 ```
 
 ## Added
-2026-12-15
+2026-12-30
 
 ---
 *Part of [Security & Data Toolkit](../../..) - Daily tools for cybersecurity, data engineering, and ML.*
