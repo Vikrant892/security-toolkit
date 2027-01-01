@@ -2,6 +2,7 @@
 
 | Date | Tool | Category | Description |
 |------|------|----------|-------------|
+| 2027-01-01 | [Password Strength Analyzer](tools/cybersecurity/password_strength_analyzer) | cybersecurity | Analyzes password strength using entropy calculation, common pattern detection, ... |
 | 2026-12-31 | [Text Classifier (TF-IDF + Naive Bayes)](tools/ml_ai/text_classifier) | ml_ai | Simple but effective text classifier using TF-IDF vectorization and Naive Bayes.... |
 | 2026-12-30 | [Statistical Anomaly Detector](tools/ml_ai/anomaly_detector_ml) | ml_ai | Detects anomalies in numerical data using Z-score, IQR, and Isolation Forest met... |
 | 2026-12-29 | [JSON ETL Transformer](tools/data_engineering/json_etl_transformer) | data_engineering | Extract, transform, and load JSON data with flattening, type coercion, field map... |
